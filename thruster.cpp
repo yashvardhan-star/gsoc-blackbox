@@ -3,5 +3,6 @@
 int main() {
     std::cout << "Thruster status: NOMINAL\n";
     std::cout << "Laser sensor: ONLINE\n";
+    std::cout << "Power mode: OVERDRIVE\n";
     return 0;
 }
